@@ -1,0 +1,4 @@
+:HL["/prism-portfolio-demo/_next/static/chunks/0mcqia2xpnfzy.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"KH8veE4E37Zp188w5EZ_A","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
